@@ -1,0 +1,7 @@
+{
+  "name": "Style Match",
+  "description": "A personal wardrobe organizer and daily outfit generator using your own clothes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
